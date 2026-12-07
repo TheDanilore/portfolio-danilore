@@ -126,6 +126,7 @@
 
     caseModal.hidden = false;
     document.body.style.overflow = 'hidden';
+    caseModal.querySelector('.case-modal-dialog').scrollTop = 0;
     modalClose.focus();
   }
 
@@ -200,6 +201,7 @@
     }
     certModal.hidden = false;
     document.body.style.overflow = 'hidden';
+    certModal.querySelector('.case-modal-dialog').scrollTop = 0;
     certClose.focus();
   }
 

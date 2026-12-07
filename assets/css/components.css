@@ -1290,6 +1290,35 @@
   }
 }
 
+/* Ficha sin imágenes: el texto usa todo el ancho */
+.modal-gallery[hidden] + .modal-info {
+  grid-column: 1 / -1;
+}
+
+/* Evita recortes en las tarjetas con diagrama y video */
+@media (max-width: 780px) {
+  .project-media.project-circuit,
+  .project-media.project-media-portrait {
+    aspect-ratio: auto;
+    min-height: 200px;
+    gap: 0.75rem;
+  }
+
+  .project-media-portrait img {
+    height: 180px;
+  }
+
+  .project-circuit {
+    padding-top: 1rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .header-actions > .btn-primary {
+    display: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

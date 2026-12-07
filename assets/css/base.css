@@ -186,6 +186,11 @@ ul, dl {
   outline-offset: 2px;
 }
 
+/* El sprite SVG oculto ocupaba 150px arriba de la página */
+svg[hidden] {
+  display: none;
+}
+
 .skip-link {
   position: absolute;
   left: -9999px;

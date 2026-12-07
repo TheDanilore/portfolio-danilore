@@ -138,6 +138,25 @@
   }
 
   document.addEventListener('keydown', (e) => {
+    // Mantiene el foco dentro del modal o menú abierto
+    if (e.key === 'Tab') {
+      const dialog = document.querySelector('.case-modal:not([hidden]), .mobile-drawer:not([hidden])');
+      if (!dialog) return;
+      const items = [...dialog.querySelectorAll('a[href], button:not([disabled])')].filter((el) => el.offsetParent !== null);
+      if (!items.length) return;
+      const first = items[0];
+      const last = items[items.length - 1];
+      const outside = !dialog.contains(document.activeElement);
+      if (e.shiftKey && (outside || document.activeElement === first)) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && (outside || document.activeElement === last)) {
+        e.preventDefault();
+        first.focus();
+      }
+      return;
+    }
+
     if (e.key === 'Escape') {
       if (Modals.closeProjectModal) Modals.closeProjectModal();
       if (Modals.closeCertModal) Modals.closeCertModal();
@@ -268,7 +287,7 @@
 
   /* 7. Active Navigation Highlight on Scroll */
   const navLinks = document.querySelectorAll('.nav-desktop .nav-link');
-  const observedSections = document.querySelectorAll('main section[id]');
+  const observedSections = document.querySelectorAll('main section');
   if ('IntersectionObserver' in window && observedSections.length > 0) {
     const observer = new IntersectionObserver(
       (entries) => {

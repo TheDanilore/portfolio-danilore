@@ -498,8 +498,6 @@
   padding-bottom: clamp(3.75rem, 6.5vw, 5.75rem);
   border-top: 1px solid var(--border);
   scroll-margin-top: 76px;
-  content-visibility: auto;
-  contain-intrinsic-size: auto 700px;
 }
 
 .section-alt {
