@@ -1,0 +1,25 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Dependencies, Build & Deployment
+node_modules/
+.vercel
+.env
+.env.*
+*.log
+
+# Impeccable local/runtime state (keep PRODUCT.md, DESIGN.md, config.json, design.json, live/config.json, surfaces/)
+.impeccable/config.local.json
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/review/
+.impeccable/build/
+.impeccable/live/sessions/
+.impeccable/live/inject-journal.json
+.impeccable/live/roots.json

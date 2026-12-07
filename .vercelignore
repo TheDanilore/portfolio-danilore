@@ -1,0 +1,9 @@
+# Exclude non-runtime documentation and tooling from Vercel deployment
+.git
+.gitignore
+.impeccable
+PRODUCT.md
+DESIGN.md
+README.md
+*.md
+assets/**/*.json

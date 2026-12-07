@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lorenzo Arteaga (TheDanilore) — Ingeniero de Sistemas, Full-Stack &amp; Mobile</title>
+  <meta name="description" content="Portafolio de Lorenzo Arteaga (TheDanilore), Ingeniero de Sistemas Full-Stack &amp; Mobile. Sistemas ERP/SaaS en Flutter y Laravel 12, e-commerce en React y Next.js, apps Angular 22, APIs e integraciones B2B.">
+  <meta name="author" content="Lorenzo Daniel Arteaga Gordillo">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#090D16">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lorenzo Arteaga (TheDanilore) — Full-Stack &amp; Mobile Architect">
+  <meta property="og:description" content="12 sistemas en producción: DANILORE ONE ERP, BarberTrack PRO, LD Invitaciones, Danilore Store (Next.js/React), Safety e integraciones B2B.">
+  <meta property="og:image" content="assets/images/projects/danilore-erp-dashboard.jpg">
+
+  <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+
+  <!-- Prevent theme flash before first paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('thedanilore-theme');
+        if (saved === 'light') {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Google Fonts: Schibsted Grotesk (Display), Onest (Body/UI), JetBrains Mono (Technical specs) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Onest:wght@400;500;600&family=Schibsted+Grotesk:wght@700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+  <svg hidden aria-hidden="true">
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></symbol>
+    <symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  </svg>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Inicio — TheDanilore Lorenzo Arteaga">
+        <span class="brand-mark" aria-hidden="true">LD</span>
+        <span class="brand-word">The<span class="brand-accent">Danilore</span></span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegación principal">
+        <a href="#proyectos" class="nav-link">Proyectos</a>
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#stack" class="nav-link">Stack</a>
+        <a href="#trayectoria" class="nav-link">Trayectoria</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Cambiar a modo claro" aria-pressed="false" title="Cambiar tema claro/oscuro">
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        </button>
+        <a href="assets/docs/CV-Lorenzo-Arteaga.pdf" class="btn btn-ghost btn-sm hide-sm" download>
+          <svg class="icon" aria-hidden="true"><use href="#i-dl"/></svg>
+          <span>CV PDF</span>
+        </a>
+        <a href="https://wa.me/51936081881?text=Hola%20Lorenzo%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20cotizar%20un%20proyecto." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          <span>Cotizar</span>
+          <svg class="icon" aria-hidden="true"><use href="#i-ext"/></svg>
+        </a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Abrir menú de navegación">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <div class="mobile-drawer-backdrop" id="drawer-backdrop"></div>
+    <nav class="mobile-drawer-panel" aria-label="Navegación móvil">
+      <div class="mobile-drawer-head">
+        <span class="brand-word">The<span class="brand-accent">Danilore</span></span>
+        <div class="mobile-head-actions">
+          <button type="button" class="theme-toggle" id="theme-toggle-mobile" aria-label="Cambiar a modo claro" aria-pressed="false">
+            <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+            <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+          </button>
+          <button type="button" class="icon-btn" id="menu-close" aria-label="Cerrar menú">
+            <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="mobile-drawer-links">
+        <a href="#proyectos" class="mobile-link">Proyectos (12)</a>
+        <a href="#servicios" class="mobile-link">Servicios</a>
+        <a href="#stack" class="mobile-link">Stack Técnico</a>
+        <a href="#trayectoria" class="mobile-link">Trayectoria &amp; Certificaciones</a>
+        <a href="#contacto" class="mobile-link">Sobre Mí &amp; Contacto</a>
+      </div>
+      <div class="mobile-drawer-actions">
+        <a href="https://wa.me/51936081881?text=Hola%20Lorenzo%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20cotizar%20un%20proyecto." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">Cotizar por WhatsApp</a>
+        <a href="assets/docs/CV-Lorenzo-Arteaga.pdf" class="btn btn-secondary btn-block" download>Descargar CV (PDF)</a>
+      </div>
+    </nav>
+  </div>
+
+  <main id="contenido">
+    <!-- Hero: Personal Identity + Interactive Production Showcase -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">Hola, soy <span class="accent-name">Lorenzo Arteaga</span></h1>
+
+          <div class="hero-identity">
+            <img
+              src="assets/images/profile/lorenzo-avatar-sm.png"
+              alt="Avatar 3D de Lorenzo Arteaga (TheDanilore)"
+              class="hero-avatar"
+              width="48"
+              height="48"
+              decoding="async"
+            >
+            <div class="hero-role-meta">
+              <strong class="hero-role">Ingeniero de Sistemas · Full-Stack &amp; Mobile</strong>
+              <span class="status-pill"><span class="status-dot" aria-hidden="true"></span>Disponible · Perú &amp; Remoto</span>
+            </div>
+          </div>
+
+          <p class="hero-lead">
+            Diseño y programo software real en producción: sistemas <strong>ERP/POS multi-tenant</strong> en Flutter y Laravel 12, tiendas y plataformas en <strong>React / Next.js</strong>, portales <strong>Angular 22</strong>, integraciones B2B y experiencias web interactivas.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="https://wa.me/51936081881?text=Hola%20Lorenzo%2C%20quiero%20cotizar%20un%20sistema%20o%20aplicaci%C3%B3n%20a%20medida." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <span>Cotizar por WhatsApp</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="#proyectos" class="btn btn-secondary">Ver 12 proyectos</a>
+            <a href="assets/docs/CV-Lorenzo-Arteaga.pdf" class="btn btn-ghost" download>
+              <svg class="icon" aria-hidden="true"><use href="#i-dl"/></svg>
+              <span>CV</span>
+            </a>
+          </div>
+
+          <dl class="hero-credentials" aria-label="Respaldo técnico verificado">
+            <div class="cred-item">
+              <dt>Experiencia Reciente</dt>
+              <dd>ALPHA Digital (Madrid)</dd>
+            </div>
+            <div class="cred-item">
+              <dt>Cloud &amp; Redes</dt>
+              <dd>Oracle OCI 2025 · CCNA</dd>
+            </div>
+            <div class="cred-item">
+              <dt>Formación</dt>
+              <dd>Ing. Sistemas UTP</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Interactive Live Showcase (Led by DANILORE ONE ERP) -->
+        <div class="hero-stage" aria-label="Vitrina interactiva de sistemas en producción">
+          <div class="stage-tabs" role="tablist" aria-label="Sistemas destacados en vivo">
+            <button type="button" class="stage-tab is-active" role="tab" aria-selected="true" data-stage="erp">
+              <span class="mono">01</span>
+              <span>DANILORE ONE</span>
+            </button>
+            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-stage="barber">
+              <span class="mono">02</span>
+              <span>BarberTrack</span>
+            </button>
+            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-stage="invitaciones">
+              <span class="mono">03</span>
+              <span>Invitaciones</span>
+            </button>
+            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-stage="store">
+              <span class="mono">04</span>
+              <span>Danilore Store</span>
+            </button>
+          </div>
+
+          <div class="stage-browser-bar">
+            <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <span class="mono browser-url" id="stage-url">inventory-store-app-six.vercel.app</span>
+            <span class="live-chip"><span class="live-dot" aria-hidden="true"></span>En vivo</span>
+          </div>
+
+          <figure class="stage-figure">
+            <img
+              id="stage-img"
+              src="assets/images/projects/danilore-erp-dashboard.jpg"
+              alt="Dashboard operativo de DANILORE ONE ERP con control de stock, alertas de lotes y tesorería en tiempo real"
+              width="960"
+              height="600"
+              fetchpriority="high"
+              decoding="async"
+            >
+          </figure>
+
+          <div class="stage-footer">
+            <div class="stage-caption">
+              <h2 id="stage-title">DANILORE ONE ERP — Control Multi-Almacén</h2>
+              <div class="stage-meta-line">
+                <span class="mono stage-code" id="stage-code">01 · ERP &amp; POS MULTI-ALMACÉN</span>
+                <span class="stage-pill mono" id="stage-stack">Flutter Wasm · Laravel 12 · Supabase</span>
+              </div>
+              <p id="stage-desc">Kardex multialmacén, alertas de lotes, punto de venta, créditos, compras y tesorería multi-tenant.</p>
+            </div>
+            <div class="stage-links">
+              <a id="stage-demo-link" href="https://inventory-store-app-six.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                <span id="stage-demo-label">Abrir demo</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-ext"/></svg>
+              </a>
+              <button type="button" class="btn btn-secondary btn-sm" id="stage-open-modal" data-project-id="erp">Ver ficha</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section: 12 Verified Systems -->
+    <section id="proyectos" class="section section-alt" aria-labelledby="proyectos-title">
+      <div class="container">
+        <div class="projects-header">
+          <div class="section-intro">
+            <h2 id="proyectos-title">Proyectos y sistemas en producción</h2>
+            <p>Doce soluciones reales entre ERPs multi-tenant, tiendas online, apps móviles, microservicios e invitaciones interactivas. Haz clic en cualquier tarjeta para ver su galería y detalles técnicos.</p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filtrar proyectos por categoría">
+            <button type="button" class="filter-btn is-active" data-filter="all">Todos (12)</button>
+            <button type="button" class="filter-btn" data-filter="erp">ERP &amp; SaaS</button>
+            <button type="button" class="filter-btn" data-filter="web">Web &amp; E-Commerce</button>
+            <button type="button" class="filter-btn" data-filter="mobile">Apps Móviles</button>
+            <button type="button" class="filter-btn" data-filter="backend">Backend &amp; ML</button>
+            <button type="button" class="filter-btn" data-filter="experience">Experiencias</button>
+          </div>
+        </div>
+
+        <!-- 01 Featured Flagship: DANILORE ONE ERP -->
+        <article class="project-featured" data-category="erp" data-project="erp">
+          <div class="project-featured-media">
+            <img src="assets/images/projects/danilore-erp-dashboard.jpg" alt="Dashboard general de DANILORE ONE ERP con métricas de inventario, ventas y tesorería" loading="lazy" decoding="async" width="960" height="600">
+            <span class="project-index mono">01 · PROYECTO PRINCIPAL</span>
+          </div>
+          <div class="project-featured-body">
+            <h3>DANILORE ONE ERP</h3>
+            <div class="project-top-meta mono">
+              <span>ERP / POS MULTI-TENANT</span>
+              <span>3 CAPTURAS · DEMO EN VIVO</span>
+            </div>
+            <p>Ecosistema empresarial completo en dos frentes: plataforma SaaS modular con aislamiento <em>Database-per-tenant</em> (Laravel 12, Vue 3, Docker, OCI, Redis) y cliente Flutter Web (Wasm/Skwasm) + Mobile bajo Clean Architecture, BLoC y Supabase RLS, ya desplegado para operación comercial real.</p>
+            <ul class="tech-tags" aria-label="Tecnologías usadas">
+              <li>Flutter Web / Mobile</li>
+              <li>BLoC &amp; Clean Arch</li>
+              <li>Laravel 12</li>
+              <li>Vue.js 3</li>
+              <li>Supabase RLS</li>
+              <li>Docker · Redis · OCI</li>
+            </ul>
+            <div class="project-actions">
+              <button type="button" class="btn btn-primary btn-sm open-case-btn" data-project-id="erp">Abrir caso completo</button>
+              <a href="https://inventory-store-app-six.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Demo en vivo ↗</a>
+              <a href="https://github.com/TheDanilore/danilore-one" target="_blank" rel="noopener noreferrer" class="text-link">GitHub SaaS →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Projects Grid (02 - 12) -->
+        <div class="projects-grid" id="projects-grid">
+          <!-- 02: BarberTrack PRO -->
+          <article class="project-card" data-category="web" data-project="barbertrack">
+            <div class="project-media">
+              <img src="assets/images/projects/barbertrack-dashboard.jpg" alt="Panel general administrativo de BarberTrack PRO con métricas operativas y turnos" loading="lazy" decoding="async" width="960" height="600">
+              <span class="project-badge mono">02 · ANGULAR 22</span>
+            </div>
+            <div class="project-body">
+              <h3>BarberTrack PRO (ERP &amp; Portal VIP)</h3>
+              <span class="project-cat mono">WEB &amp; PWA · ERP BARBERÍA</span>
+              <p>Panel oscuro de alta densidad con paleta de comandos <code>⌘K</code>, arqueo de caja atómico y vista dual hacia Portal VIP con sellos de fidelidad y reservas.</p>
+              <ul class="tech-tags">
+                <li>Angular 22</li>
+                <li>TypeScript 5</li>
+                <li>Supabase</li>
+                <li>PWA</li>
+              </ul>
+              <div class="project-foot">
+                <button type="button" class="card-detail-btn open-case-btn" data-project-id="barbertrack">Ver galería (3) →</button>
+                <a href="https://barbershop-management-one.vercel.app/" target="_blank" rel="noopener noreferrer" class="mono card-ext-link">Demo en vivo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03: LD Invitaciones -->
+          <article class="project-card" data-category="experience" data-project="invitaciones">
+            <div class="project-media">
+              <img src="assets/images/projects/ld-invitaciones-hero-v2.jpg" alt="Portada de LD Invitaciones con vista previa interactiva móvil para eventos" loading="lazy" decoding="async" width="960" height="600">
+              <span class="project-badge mono">03 · PRODUCTO COMERCIAL</span>
+            </div>
+            <div class="project-body">
+              <h3>LD Invitaciones &amp; Panel de Anfitriones</h3>
+              <span class="project-cat mono">EVENTOS · 3 DEMOS EN VIVO</span>
+              <p>Invitaciones web interactivas para bodas y XV años con apertura 3D, enlace nominal, pase QR, Yape QR y consola de control en tiempo real con <em>Modo Puerta</em>.</p>
+              <ul class="tech-tags">
+                <li>HTML5 &amp; CSS3</li>
+                <li>JavaScript</li>
+                <li>QR &amp; Modo Puerta</li>
+                <li>Panel Real-Time</li>
+              </ul>
+              <div class="project-foot">
+                <button type="button" class="card-detail-btn open-case-btn" data-project-id="invitaciones">Ver galería (4) →</button>
+                <a href="https://invitaciones-danilore.vercel.app/" target="_blank" rel="noopener noreferrer" class="mono card-ext-link">Sitio en vivo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04: Danilore Store -->
+          <article class="project-card" data-category="web" data-project="store">
+            <div class="project-media">
+              <img src="assets/images/projects/danilore-store-hero.jpg" alt="Tienda online Danilore Store desarrollada en Next.js, React y Tailwind CSS" loading="lazy" decoding="async" width="960" height="600">
+              <span class="project-badge mono">04 · NEXT.JS + REACT</span>
+            </div>
+            <div class="project-body">
+              <h3>Danilore Store — Tienda Online</h3>
+              <span class="project-cat mono">E-COMMERCE PWA · PERÚ</span>
+              <p>E-commerce completo en S/ PEN con catálogo filtrable por categoría, stock y variantes, combos -10%, bolsa interactiva y cálculo automático de envíos Shalom.</p>
+              <ul class="tech-tags">
+                <li>Next.js</li>
+                <li>React</li>
+                <li>Tailwind CSS</li>
+                <li>PWA</li>
+              </ul>
+              <div class="project-foot">
+                <button type="button" class="card-detail-btn open-case-btn" data-project-id="store">Ver galería (2) →</button>
+                <a href="https://danilore-store.vercel.app/" target="_blank" rel="noopener noreferrer" class="mono card-ext-link">Tienda en vivo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05: Safety -->
+          <article class="project-card" data-category="mobile" data-project="safety">
+            <div class="project-media">
+              <img src="assets/images/projects/app-safety.webp" alt="Pantallas móviles de la aplicación Safety para rutas seguras" loading="lazy" decoding="async" width="1440" height="1080">
+              <span class="project-badge mono">05 · FLUTTER MOBILE</span>
+            </div>
+            <div class="project-body">
+              <h3>Safety — Rutas Seguras</h3>
+              <span class="project-cat mono">APP MÓVIL · GEOLOCALIZACIÓN</span>
+              <p>Aplicación móvil enfocada en seguridad ciudadana para identificar rutas seguras, mapear zonas de riesgo en tiempo real y conectar usuarios con alertas geolocalizadas.</p>
+              <ul class="tech-tags">
+                <li>Flutter</li>
+                <li>Firebase</li>
+                <li>Google Maps API</li>
+                <li>Magic Loops</li>
+              </ul>
+              <div class="project-foot">
+                <button type="button" class="card-detail-btn open-case-btn" data-project-id="safety">Ver ficha →</button>
+                <a href="https://github.com/TheDanilore/Safety-App" target="_blank" rel="noopener noreferrer" class="mono card-ext-link">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 06: ChurnInsight (Live Architectural Diagram Plate) -->
+          <article class="project-card" data-category="backend" data-project="churninsight">
+            <div class="project-media project-circuit" aria-label="Diagrama de arquitectura de microservicios ChurnInsight">
+              <div class="circuit-head mono">
+                <span>06 · MONOREPO DOCKER</span>
+                <span>JAVA ↔ FASTAPI ML</span>
+              </div>
+              <div class="circuit-nodes">
+                <div class="c-node">
+                  <span class="mono">FRONTEND</span>
+                  <strong>Vue.js 3 + Vite</strong>
+                </div>
+                <span class="c-arrow" aria-hidden="true">↔</span>
+                <div class="c-node c-node-core">
+                  <span class="mono">BACKEND CORE</span>
+                  <strong>Java 21 · Spring Boot</strong>
+                </div>
+                <span class="c-arrow" aria-hidden="true">↔</span>
+                <div class="c-node">
+                  <span class="mono">SERVICIO ML</span>
+                  <strong>Python · FastAPI</strong>
+                </div>
+              </div>
+              <div class="circuit-store mono">
+                <span>PostgreSQL 15</span>
+                <span>·</span>
+                <span>Redis Alpine (Queues)</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>ChurnInsight — Predicción de Churn</h3>
+              <span class="project-cat mono">MICROSERVICIOS &amp; MACHINE LEARNING</span>
+              <p>Monorepo contenerizado que desacopla el núcleo transaccional en Java 21 / Spring Boot de un microservicio independiente de inferencia predictiva en Python FastAPI.</p>
+              <ul class="tech-tags">
+                <li>Java 21</li>
+                <li>Spring Boot</li>
+                <li>FastAPI ML</li>
+                <li>Docker · Redis</li>
+              </ul>
+              <div class="project-foot">
+                <button type="button" class="card-detail-btn open-case-btn" data-project-id="churninsight">Ver arquitectura →</button>
+                <a href="https://github.com/TheDanilore/churn-insight-project" target="_blank" rel="noopener noreferrer" class="mono card-ext-link">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 07: Middleware Shopify <-> HiOffice -->
+          <article class="project-card" data-category="backend" data-project="middleware">
+            <div class="project-media">
+              <img src="assets/images/projects/middleware-shopify.jpg" alt="Interfaz del Middleware B2B de sincronización Shopify HiOffice" loading="lazy" decoding="async" width="960" height="540">
+              <span class="project-badge mono">07 · ALPHA MADRID</span>
+            </div>
+            <div class="project-body">
+              <h3>Middleware B2B (Shopify ↔ HiOffice)</h3>
+              <span class="project-cat mono">INTEGRACIÓN B2B · PRODUCCIÓN</span>
+              <p>Sincronización bidireccional y en tiempo real de productos, inventario y pedidos entre e-commerce y ERP corporativo con Laravel 12, webhooks y workers Redis.</p>
+              <ul class="tech-tags">
+                <li>Laravel 12</li>
+                <li>Redis Queues</li>
+                <li>MySQL 8.0</li>
+                <li>Docker</li>
+              </ul>
+              <div class="project-foot">
+                <button type="button" class="card-detail-btn open-case-btn" data-project-id="middleware">Ver caso técnico →</button>
+                <span class="mono card-muted">Privado · Madrid</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 08: Mensaje del Polo Norte -->
+          <article class="project-card" data-category="experience" data-project="polonorte">
+            <div class="project-media">
+              <img src="assets/images/projects/polo-norte.jpg" alt="Experiencia web interactiva Mensaje del Polo Norte" loading="lazy" decoding="async" width="1024" height="483">
+              <span class="project-badge mono">08 · STORYTELLING WEB</span>
+            </div>
+            <div class="project-body">
+              <h3>Mensaje del Polo Norte — Carta Interactiva</h3>
+              <span class="project-cat mono">EXPERIENCIA PERSONALIZADA</span>
+              <p>Recorrido narrativo web por etapas con sobre animado, sello de lacre, nieve generativa, audio sincronizado y enlace único personalizado por destinatario.</p>
+              <ul class="tech-tags">
+                <li>HTML / CSS / JS</li>
+                <li>Animación Web</li>
+                <li>Audio Interactivo</li>
+                <li>Vercel</li>
+              </ul>
+              <div class="project-foot">
+                <button type="button" class="card-detail-btn open-case-btn" data-project-id="polonorte">Ver detalle →</button>
+                <a href="https://mensajedelpolonorteanaju.vercel.app/" target="_blank" rel="noopener noreferrer" class="mono card-ext-link">Abrir experiencia ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 09: Videos Comerciales Remotion -->
+          <article class="project-card" data-category="experience" data-project="remotion">
+            <div class="project-media project-media-portrait">
+              <img src="assets/images/projects/remotion-video-frame.jpg" alt="Fotograma de video narrativo vertical producido con Remotion" loading="lazy" decoding="async" width="572" height="832">
+              <div class="portrait-spec-panel">
+                <span class="mono">9:16 VERTICAL</span>
+                <strong>Video por código</strong>
+                <span class="mono">1080×1920 · MP4</span>
+              </div>
+              <span class="project-badge mono">09 · REMOTION</span>
+            </div>
+            <div class="project-body">
+              <h3>Videos Comerciales Programáticos (Remotion)</h3>
+              <span class="project-cat mono">CREATIVE TECH · VIDEO EN CÓDIGO</span>
+              <p>Sistema automatizado con React, TypeScript, Remotion y Playwright para generar videos verticales narrativos y anuncios de producto ERP listos para pauta.</p>
+              <ul class="tech-tags">
+                <li>Remotion</li>
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>FFmpeg</li>
+              </ul>
+              <div class="project-foot">
+                <button type="button" class="card-detail-btn open-case-btn" data-project-id="remotion">Ver detalle →</button>
+                <a href="https://wa.me/51936081881?text=Hola%20Lorenzo%2C%20vi%20tu%20proyecto%20de%20videos%20animados%20con%20Remotion%20y%20quiero%20cotizar." target="_blank" rel="noopener noreferrer" class="mono card-ext-link">Cotizar video ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10: Consultorio Odontológico -->
+          <article class="project-card" data-category="erp" data-project="odontologia">
+            <div class="project-media">
+              <img src="assets/images/projects/consultorio-odontologico.jpg" alt="Sistema Integral de Consultorio Odontológico en Spring Boot" loading="lazy" decoding="async" width="960" height="507">
+              <span class="project-badge mono">10 · SPRING BOOT</span>
+            </div>
+            <div class="project-body">
+              <h3>Sistema Integral de Consultorio Odontológico</h3>
+              <span class="project-cat mono">GESTIÓN CLÍNICA · RBAC</span>
+              <p>Gestión de historiales clínicos, citas y facturación con backend Spring Boot, PostgreSQL y Docker, control de acceso basado en roles y cliente de escritorio.</p>
+              <ul class="tech-tags">
+                <li>Spring Boot</li>
+                <li>Java</li>
+                <li>PostgreSQL</li>
+                <li>Docker</li>
+              </ul>
+              <div class="project-foot">
+                <button type="button" class="card-detail-btn open-case-btn" data-project-id="odontologia">Ver ficha →</button>
+                <a href="https://github.com/TheDanilore/ConsultorioOdontologicoBackend" target="_blank" rel="noopener noreferrer" class="mono card-ext-link">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11: ETIBOT -->
+          <article class="project-card" data-category="web" data-project="etibot">
+            <div class="project-media">
+              <img src="assets/images/projects/etibot-chatbot.jpg" alt="ETIBOT Chatbot Inteligente conectado con Watson Assistant" loading="lazy" decoding="async" width="960" height="511">
+              <span class="project-badge mono">11 · REACT + LARAVEL</span>
+            </div>
+            <div class="project-body">
+              <h3>ETIBOT — Chatbot Inteligente 24/7</h3>
+              <span class="project-cat mono">FULL-STACK · WEBSOCKETS &amp; NLP</span>
+              <p>Ecosistema Full-Stack que une un motor de procesamiento de lenguaje natural en Laravel + IBM Watson Assistant con una interfaz en React conectada vía WebSockets.</p>
+              <ul class="tech-tags">
+                <li>React</li>
+                <li>Laravel</li>
+                <li>Watson Assistant</li>
+                <li>WebSockets</li>
+              </ul>
+              <div class="project-foot">
+                <button type="button" class="card-detail-btn open-case-btn" data-project-id="etibot">Ver ficha →</button>
+                <a href="https://github.com/TheDanilore/EtiBot" target="_blank" rel="noopener noreferrer" class="mono card-ext-link">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 12: Danilore Rifas -->
+          <article class="project-card" data-category="erp" data-project="rifas">
+            <div class="project-media">
+              <img src="assets/images/projects/danilore-rifas.jpg" alt="Plataforma web Danilore Rifas con premios progresivos" loading="lazy" decoding="async" width="960" height="545">
+              <span class="project-badge mono">12 · LARAVEL + VUE 3</span>
+            </div>
+            <div class="project-body">
+              <h3>Danilore Rifas — Premios Progresivos</h3>
+              <span class="project-cat mono">E-COMMERCE &amp; SORTEOS</span>
+              <p>Plataforma de rifas online en Laravel 12 + Vue 3 + Docker Compose con desbloqueo progresivo de premios por ventas, integración Yape/Plin y panel administrativo.</p>
+              <ul class="tech-tags">
+                <li>Laravel 12</li>
+                <li>Vue.js 3</li>
+                <li>Docker Compose</li>
+                <li>Sanctum</li>
+              </ul>
+              <div class="project-foot">
+                <button type="button" class="card-detail-btn open-case-btn" data-project-id="rifas">Ver captura →</button>
+                <a href="https://github.com/TheDanilore/rifas-backend" target="_blank" rel="noopener noreferrer" class="mono card-ext-link">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="section" aria-labelledby="servicios-title">
+      <div class="container">
+        <div class="section-intro">
+          <h2 id="servicios-title">Qué construyo para tu negocio o equipo</h2>
+          <p>Soluciones con arquitectura de producción, entregadas de principio a fin y listas para operar o vender.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card service-card-featured">
+            <div class="service-head">
+              <h3>Sistemas ERP, POS &amp; SaaS Multi-tenant</h3>
+              <span class="service-proof mono">Caso: DANILORE ONE ERP</span>
+            </div>
+            <p>Control integral de inventarios por lotes (Kardex), múltiples almacenes, punto de venta, cuentas por cobrar/pagar, caja contable y roles con aislamiento por empresa.</p>
+            <ul class="service-list">
+              <li>Arquitectura segura con Supabase RLS / Database-per-tenant</li>
+              <li>Alertas automáticas de stock mínimo y vencimientos</li>
+              <li>Despliegue en Flutter Web/Mobile, Laravel 12, PostgreSQL y Docker</li>
+            </ul>
+            <div class="service-actions">
+              <a href="https://wa.me/51936081881?text=Hola%20Lorenzo%2C%20me%20interesa%20cotizar%20un%20Sistema%20ERP%20o%20POS%20a%20medida%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Cotizar ERP / POS</a>
+              <a href="https://inventory-store-app-six.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-link">Ver demo en vivo →</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-head">
+              <h3>E-Commerce &amp; Web Apps (React · Next.js · Angular)</h3>
+              <span class="service-proof mono">Casos: Danilore Store · BarberTrack</span>
+            </div>
+            <p>Tiendas online rápidas, portales de clientes y sistemas administrativos web optimizados para conversión, SEO, filtros instantáneos y experiencia PWA instalable.</p>
+            <ul class="service-list">
+              <li>Next.js App Router, React, TypeScript 5, Tailwind CSS y Angular 22</li>
+              <li>Cálculo de envíos, variantes de producto y flujos por WhatsApp</li>
+              <li>Control de citas, fidelización por sellos y boletas digitales</li>
+            </ul>
+            <div class="service-actions">
+              <a href="https://wa.me/51936081881?text=Hola%20Lorenzo%2C%20quiero%20cotizar%20una%20Tienda%20Online%20o%20Web%20App%20en%20React%20o%20Angular." target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Cotizar Web / E-Commerce</a>
+              <a href="https://danilore-store.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-link">Ver Danilore Store →</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-head">
+              <h3>Apps Móviles Flutter &amp; Integraciones B2B</h3>
+              <span class="service-proof mono">Casos: Safety · Shopify ↔ HiOffice</span>
+            </div>
+            <p>Aplicaciones Android/iOS multiplataforma y middlewares resilientes para conectar tu e-commerce con tu ERP, APIs externas, webhooks y colas asíncronas.</p>
+            <ul class="service-list">
+              <li>Flutter con Clean Architecture, BLoC, Firebase y Google Maps</li>
+              <li>Microservicios en Java 21 Spring Boot, Laravel 12 y Python FastAPI</li>
+              <li>Colas de alta concurrencia con Redis y contenedores Docker</li>
+            </ul>
+            <div class="service-actions">
+              <a href="https://wa.me/51936081881?text=Hola%20Lorenzo%2C%20necesito%20desarrollar%20una%20App%20M%C3%B3vil%20o%20integrar%20sistemas%20y%20APIs." target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Cotizar App / API</a>
+              <a href="https://github.com/TheDanilore/Safety-App" target="_blank" rel="noopener noreferrer" class="text-link">Ver repo Safety →</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-head">
+              <h3>Experiencias Interactivas &amp; Videos Remotion</h3>
+              <span class="service-proof mono">Casos: LD Invitaciones · Remotion</span>
+            </div>
+            <p>Invitaciones web 3D a medida para eventos con pase QR y panel de anfitriones en tiempo real, más videos comerciales verticales animados por código.</p>
+            <ul class="service-list">
+              <li>Enlace nominal por invitado, Yape QR y validación en Modo Puerta</li>
+              <li>Videos 9:16 automatizados con React, TypeScript, Remotion y FFmpeg</li>
+              <li>Sin descargas para el usuario final y optimizados para móvil</li>
+            </ul>
+            <div class="service-actions">
+              <a href="https://wa.me/51936081881?text=Hola%20Lorenzo%2C%20quiero%20cotizar%20una%20invitaci%C3%B3n%20web%20o%20video%20comercial%20Remotion." target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Cotizar experiencia</a>
+              <a href="https://invitaciones-danilore.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-link">Ver LD Invitaciones →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stack by Architectural Layer -->
+    <section id="stack" class="section section-alt" aria-labelledby="stack-title">
+      <div class="container">
+        <div class="section-intro">
+          <h2 id="stack-title">Stack organizado por capas de arquitectura</h2>
+          <p>Tecnologías seleccionadas según propósito: velocidad de interfaz, integridad transaccional, aislamiento multi-tenant y analítica.</p>
+        </div>
+
+        <div class="stack-matrix">
+          <div class="stack-layer">
+            <h3>Frontend Web &amp; E-Commerce</h3>
+            <p>Aplicaciones web modernas, tiendas rápidas y SPAs corporativas con enfoque responsivo y PWA.</p>
+            <ul class="stack-pills">
+              <li>
+                <img src="assets/images/skills/react-dark.svg" alt="" width="17" height="17" class="skill-svg logo-dark" loading="lazy" decoding="async" aria-hidden="true">
+                <img src="assets/images/skills/react-light.svg" alt="" width="17" height="17" class="skill-svg logo-light" loading="lazy" decoding="async" aria-hidden="true">
+                <span>React</span>
+              </li>
+              <li>Next.js (App Router)</li>
+              <li>TypeScript 5.x</li>
+              <li>
+                <img src="assets/images/skills/tailwindcss.svg" alt="" width="17" height="17" class="skill-svg" loading="lazy" decoding="async" aria-hidden="true">
+                <span>Tailwind CSS</span>
+              </li>
+              <li>Angular 22</li>
+              <li>
+                <img src="assets/images/skills/vue.svg" alt="" width="17" height="17" class="skill-svg" loading="lazy" decoding="async" aria-hidden="true">
+                <span>Vue.js 3</span>
+              </li>
+              <li>
+                <img src="assets/images/skills/astro.svg" alt="" width="17" height="17" class="skill-svg skill-invert-dark" loading="lazy" decoding="async" aria-hidden="true">
+                <span>Astro</span>
+              </li>
+              <li>PWA</li>
+              <li>
+                <img src="assets/images/skills/html5.svg" alt="" width="17" height="17" class="skill-svg" loading="lazy" decoding="async" aria-hidden="true">
+                <img src="assets/images/skills/css3.svg" alt="" width="17" height="17" class="skill-svg" loading="lazy" decoding="async" aria-hidden="true">
+                <span>HTML5 / CSS3</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="stack-layer">
+            <h3>Mobile &amp; Multiplataforma</h3>
+            <p>Aplicaciones fluidas para Android, iOS y WebAssembly bajo arquitectura limpia y estado predecible.</p>
+            <ul class="stack-pills">
+              <li>
+                <img src="assets/images/skills/flutter.svg" alt="" width="17" height="17" class="skill-svg" loading="lazy" decoding="async" aria-hidden="true">
+                <span>Flutter (Dart)</span>
+              </li>
+              <li>Flutter Web (Wasm)</li>
+              <li>BLoC / Cubit</li>
+              <li>Clean Architecture</li>
+              <li>Google Maps API</li>
+              <li>Material Design 3</li>
+            </ul>
+          </div>
+
+          <div class="stack-layer">
+            <h3>Backend, APIs &amp; Cloud</h3>
+            <p>Servicios transaccionales seguros, colas asíncronas, contenedores y despliegues reproducibles.</p>
+            <ul class="stack-pills">
+              <li>
+                <img src="assets/images/skills/java.svg" alt="" width="17" height="17" class="skill-svg" loading="lazy" decoding="async" aria-hidden="true">
+                <img src="assets/images/skills/spring.svg" alt="" width="17" height="17" class="skill-svg" loading="lazy" decoding="async" aria-hidden="true">
+                <span>Java 21 (Spring Boot)</span>
+              </li>
+              <li>
+                <img src="assets/images/skills/laravel.svg" alt="" width="17" height="17" class="skill-svg" loading="lazy" decoding="async" aria-hidden="true">
+                <span>PHP (Laravel 12)</span>
+              </li>
+              <li>
+                <img src="assets/images/skills/fastapi.svg" alt="" width="17" height="17" class="skill-svg" loading="lazy" decoding="async" aria-hidden="true">
+                <span>Python 3.13 (FastAPI)</span>
+              </li>
+              <li>
+                <img src="assets/images/skills/django.svg" alt="" width="17" height="17" class="skill-svg" loading="lazy" decoding="async" aria-hidden="true">
+                <span>Django</span>
+              </li>
+              <li>
+                <img src="assets/images/skills/nodejs.svg" alt="" width="17" height="17" class="skill-svg" loading="lazy" decoding="async" aria-hidden="true">
+                <span>Node.js</span>
+              </li>
+              <li>WebSockets</li>
+              <li>
+                <img src="assets/images/skills/docker.svg" alt="" width="17" height="17" class="skill-svg" loading="lazy" decoding="async" aria-hidden="true">
+                <span>Docker</span>
+              </li>
+              <li>Redis (Queues)</li>
+              <li>
+                <img src="assets/images/skills/oracle-oci-2025.svg" alt="" width="17" height="17" class="skill-svg" loading="lazy" decoding="async" aria-hidden="true">
+                <span>Oracle Cloud (OCI)</span>
+              </li>
+              <li>
+                <img src="assets/images/skills/railway-dark.svg" alt="" width="17" height="17" class="skill-svg logo-dark" loading="lazy" decoding="async" aria-hidden="true">
+                <img src="assets/images/skills/railway-light.svg" alt="" width="17" height="17" class="skill-svg logo-light" loading="lazy" decoding="async" aria-hidden="true">
+                <span>Railway</span>
+              </li>
+              <li>
+                <img src="assets/images/skills/linux.svg" alt="" width="17" height="17" class="skill-svg" loading="lazy" decoding="async" aria-hidden="true">
+                <span>Linux</span>
+              </li>
+              <li>
+                <img src="assets/images/skills/postman.svg" alt="" width="17" height="17" class="skill-svg" loading="lazy" decoding="async" aria-hidden="true">
+                <span>Postman</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="stack-layer">
+            <h3>Datos, CRM, ML &amp; Proyección</h3>
+            <p>Persistencia relacional con seguridad por fila, integraciones CRM, analítica con Python y video programático.</p>
+            <ul class="stack-pills">
+              <li>Supabase (RLS)</li>
+              <li>PostgreSQL 15</li>
+              <li>
+                <img src="assets/images/skills/mysql.svg" alt="" width="17" height="17" class="skill-svg" loading="lazy" decoding="async" aria-hidden="true">
+                <span>MySQL 8.0</span>
+              </li>
+              <li>Firebase</li>
+              <li>
+                <img src="assets/images/skills/salesforce.svg" alt="" width="17" height="17" class="skill-svg" loading="lazy" decoding="async" aria-hidden="true">
+                <span>Salesforce</span>
+              </li>
+              <li>
+                <img src="assets/images/skills/python.svg" alt="" width="17" height="17" class="skill-svg" loading="lazy" decoding="async" aria-hidden="true">
+                <span>Python / Pandas</span>
+              </li>
+              <li>Remotion / Playwright</li>
+              <li class="pill-horizon">Proyección: Go</li>
+              <li class="pill-horizon">Proyección: Rust</li>
+              <li class="pill-horizon">Kubernetes &amp; Kafka</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trajectory & Verified Certifications -->
+    <section id="trayectoria" class="section" aria-labelledby="trayectoria-title">
+      <div class="container">
+        <div class="section-intro">
+          <h2 id="trayectoria-title">Trayectoria, formación y certificaciones</h2>
+          <p>Experiencia real entregando software en entornos internacionales y sector público, respaldada por certificaciones oficiales verificables.</p>
+        </div>
+
+        <div class="trajectory-grid">
+          <div class="timeline-col">
+            <h3 class="col-heading">Experiencia &amp; Educación</h3>
+
+            <article class="timeline-item">
+              <h4>Software &amp; Mobile Developer — ALPHA Digital Consulting</h4>
+              <div class="timeline-meta mono">
+                <span>FEB 2025 – OCT 2025</span>
+                <span>MADRID, ESPAÑA (REMOTO)</span>
+              </div>
+              <ul>
+                <li>Lideré el desarrollo integral de aplicaciones web y móviles nativas/multiplataforma asegurando comunicación fluida cliente-servidor.</li>
+                <li>Integré tiendas Shopify con el ERP corporativo HiOffice mediante middlewares de alta concurrencia y colas asíncronas en Redis.</li>
+                <li>Ejecuté arquitecturas contenerizadas con Docker para despliegues confiables y resiliencia de datos.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item">
+              <h4>Asistente (Secretaría Regional) — Dirección Regional de la Producción Ancash</h4>
+              <div class="timeline-meta mono">
+                <span>FEB 2024 – MAY 2024</span>
+                <span>CHIMBOTE, PERÚ</span>
+              </div>
+              <ul>
+                <li>Automaticé el 30% de los procesos documentales en el sistema SISGEDO, reduciendo los tiempos de ejecución en un 20% mediante scripts y optimización de flujos.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item">
+              <h4>Ingeniería de Sistemas e Informática</h4>
+              <div class="timeline-meta mono">
+                <span>AGO 2020 – 2026 (CULMINADO)</span>
+                <span>UNIVERSIDAD TECNOLÓGICA DEL PERÚ</span>
+              </div>
+              <p>Formación integral en arquitectura de software, estructuras de datos, redes, gestión de proyectos y analítica. Voluntariado activo en <strong>La Liga Contra el Cáncer</strong> (Colecta Pública 2022, +200 interacciones positivas).</p>
+            </article>
+          </div>
+
+          <div class="certs-col">
+            <h3 class="col-heading">Certificaciones &amp; Credenciales</h3>
+
+            <ul class="certs-list">
+              <li class="cert-row">
+                <div>
+                  <strong>Oracle Cloud Infrastructure 2025 Certified Foundations Associate</strong>
+                  <span class="cert-org">Oracle University · Cloud &amp; Infraestructura (2025)</span>
+                </div>
+                <div class="cert-actions mono">
+                  <button type="button" class="cert-view-btn open-cert-btn" data-cert-id="oci">Ver insignia</button>
+                  <a href="https://www.credly.com/users/lorenzo-daniel-arteaga-gordillo.8973a840" target="_blank" rel="noopener noreferrer" class="cert-link">Credly ↗</a>
+                </div>
+              </li>
+
+              <li class="cert-row">
+                <div>
+                  <strong>CCNA: Introduction to Networks</strong>
+                  <span class="cert-org">CISCO Systems · Redes &amp; Conectividad</span>
+                </div>
+                <div class="cert-actions mono">
+                  <button type="button" class="cert-view-btn open-cert-btn" data-cert-id="ccna">Ver diploma</button>
+                  <a href="https://www.credly.com/badges/36ebba3b-f898-4324-85ac-d18380303b58" target="_blank" rel="noopener noreferrer" class="cert-link">Verificar ↗</a>
+                </div>
+              </li>
+
+              <li class="cert-row">
+                <div>
+                  <strong>Programa ONE Tech Foundation G8 — Data Science &amp; ML</strong>
+                  <span class="cert-org">Oracle / Alura Latam · Python, Estadística y Modelado (2025)</span>
+                </div>
+                <div class="cert-actions mono">
+                  <button type="button" class="cert-view-btn open-cert-btn" data-cert-id="alura">Ver diploma</button>
+                  <a href="https://app.aluracursos.com/program/certificate/1251dea1-101d-4a20-9105-3e92b5ee082b?lang" target="_blank" rel="noopener noreferrer" class="cert-link">Verificar ↗</a>
+                </div>
+              </li>
+
+              <li class="cert-row">
+                <div>
+                  <strong>Desarrollo Back-End &amp; Desarrollo Front-End</strong>
+                  <span class="cert-org">Ministerio de Trabajo y Promoción del Empleo (MTPE)</span>
+                </div>
+                <div class="cert-actions mono">
+                  <button type="button" class="cert-view-btn open-cert-btn" data-cert-id="mtpe">Ver diplomas</button>
+                  <a href="https://capacitate.trabajo.gob.pe/mod/customcert/verify_certificate.php?contextid=284555&code=XDmImeMw3E&qrcode=1" target="_blank" rel="noopener noreferrer" class="cert-link">Back ↗</a>
+                  <a href="https://capacitate.trabajo.gob.pe/mod/customcert/verify_certificate.php?contextid=259504&code=9fgxz6BqPy&qrcode=1" target="_blank" rel="noopener noreferrer" class="cert-link">Front ↗</a>
+                </div>
+              </li>
+
+              <li class="cert-row">
+                <div>
+                  <strong>Programación Avanzada &amp; Comercio Electrónico</strong>
+                  <span class="cert-org">Universidad Militar Nueva Granada</span>
+                </div>
+                <div class="cert-actions mono">
+                  <button type="button" class="cert-view-btn open-cert-btn" data-cert-id="umng">Ver diploma</button>
+                </div>
+              </li>
+
+              <li class="cert-row">
+                <div>
+                  <strong>Curso Profesional de JAVA</strong>
+                  <span class="cert-org">Código Facilito · POO, Streams &amp; Enterprise</span>
+                </div>
+                <div class="cert-actions mono">
+                  <button type="button" class="cert-view-btn open-cert-btn" data-cert-id="java">Ver diploma</button>
+                  <a href="https://codigofacilito.com/certificates/d0600f1d-cf2d-41e7-945a-507c732bb2b6" target="_blank" rel="noopener noreferrer" class="cert-link">Verificar ↗</a>
+                </div>
+              </li>
+
+              <li class="cert-row">
+                <div>
+                  <strong>Certificado en Inglés A2 (MCER)</strong>
+                  <span class="cert-org">Universidad Tecnológica del Perú (UTP)</span>
+                </div>
+                <div class="cert-actions mono">
+                  <button type="button" class="cert-view-btn open-cert-btn" data-cert-id="ingles">Ver diploma</button>
+                  <span class="cert-tag">SIST007</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Contact Section -->
+    <section id="contacto" class="section section-alt" aria-labelledby="contacto-title">
+      <div class="container contact-layout">
+        <div class="about-panel">
+          <div class="portrait-frame">
+            <img
+              id="portrait-img"
+              src="assets/images/profile/lorenzo-photo.jpg"
+              alt="Retrato de Lorenzo Daniel Arteaga Gordillo"
+              width="640"
+              height="853"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="portrait-switch" role="group" aria-label="Cambiar vista de retrato">
+              <button type="button" class="portrait-btn is-active" data-portrait="photo">Foto real</button>
+              <button type="button" class="portrait-btn" data-portrait="avatar">Avatar 3D</button>
+            </div>
+          </div>
+
+          <div class="about-copy">
+            <h2 id="contacto-title">Trabajemos juntos en tu próximo sistema</h2>
+            <p>Si necesitas implementar un ERP a medida, lanzar tu e-commerce en React/Next.js, crear una app Flutter o sumar a un ingeniero Full-Stack &amp; Mobile a tu equipo, escríbeme directo.</p>
+
+            <div class="direct-channels">
+              <a href="mailto:arteagagordillol@gmail.com" class="channel-row">
+                <span class="mono">EMAIL</span>
+                <strong>arteagagordillol@gmail.com</strong>
+              </a>
+              <a href="https://wa.me/51936081881" target="_blank" rel="noopener noreferrer" class="channel-row">
+                <span class="mono">WHATSAPP</span>
+                <strong>+51 936 081 881</strong>
+              </a>
+              <a href="https://github.com/TheDanilore" target="_blank" rel="noopener noreferrer" class="channel-row">
+                <span class="mono">GITHUB</span>
+                <strong>github.com/TheDanilore</strong>
+              </a>
+              <a href="https://www.linkedin.com/in/lorenzo-daniel-arteaga-gordillo-a01929307/" target="_blank" rel="noopener noreferrer" class="channel-row">
+                <span class="mono">LINKEDIN</span>
+                <strong>Lorenzo Daniel Arteaga Gordillo</strong>
+              </a>
+              <a href="https://www.credly.com/users/lorenzo-daniel-arteaga-gordillo.8973a840" target="_blank" rel="noopener noreferrer" class="channel-row">
+                <span class="mono">CREDLY</span>
+                <strong>Insignias verificadas</strong>
+              </a>
+              <a href="https://www.youtube.com/@TheDanilore" target="_blank" rel="noopener noreferrer" class="channel-row">
+                <span class="mono">YOUTUBE</span>
+                <strong>@TheDanilore (Demos técnicas)</strong>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="conversion-panel">
+          <div class="whatsapp-box">
+            <h3>Cotización directa por WhatsApp</h3>
+            <p>Elige el tipo de proyecto o consulta y abre WhatsApp con el mensaje prellenado:</p>
+
+            <div class="intent-grid" role="group" aria-label="Tipo de consulta para WhatsApp">
+              <button type="button" class="intent-btn is-active" data-intent="erp">Sistema ERP / POS</button>
+              <button type="button" class="intent-btn" data-intent="ecommerce">E-Commerce / Next.js</button>
+              <button type="button" class="intent-btn" data-intent="app">App Móvil Flutter</button>
+              <button type="button" class="intent-btn" data-intent="b2b">Integración B2B / API</button>
+              <button type="button" class="intent-btn" data-intent="invitacion">LD Invitaciones / Evento</button>
+              <button type="button" class="intent-btn" data-intent="video">Video Remotion</button>
+              <button type="button" class="intent-btn" data-intent="empleo">Oportunidad Laboral</button>
+            </div>
+
+            <a id="wa-dynamic-link" href="https://wa.me/51936081881?text=Hola%20Lorenzo%2C%20me%20interesa%20cotizar%20un%20Sistema%20ERP%20o%20POS%20a%20medida%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">
+              <span id="wa-dynamic-label">Abrir WhatsApp: Sistema ERP / POS</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-ext"/></svg>
+            </a>
+          </div>
+
+          <form id="contact-form" class="contact-form" action="https://formspree.io/f/xanewpke" method="POST" novalidate>
+            <h3>O envíame un correo detallado</h3>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="name">Nombre completo</label>
+                <input type="text" id="name" name="name" autocomplete="name" placeholder="Tu nombre o empresa" required>
+                <span class="field-error" id="error-name" role="alert"></span>
+              </div>
+              <div class="form-field">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="nombre@empresa.com" required>
+                <span class="field-error" id="error-email" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="subject">Asunto / Tipo de proyecto</label>
+              <input type="text" id="subject" name="subject" placeholder="Ej. Sistema ERP, Tienda Next.js, App Flutter o Entrevista" required>
+              <span class="field-error" id="error-subject" role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="message">Cuéntame qué necesitas construir</label>
+              <textarea id="message" name="message" rows="4" placeholder="Describe brevemente tu negocio, alcance o vacante..." required></textarea>
+              <span class="field-error" id="error-message" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn-secondary btn-block" id="submit-btn">
+              <span id="submit-btn-text">Enviar mensaje</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </button>
+
+            <p id="form-status" class="form-status" aria-live="polite" hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Lorenzo Daniel Arteaga Gordillo · TheDanilore</strong>
+        <p class="mono">Chimbote, Perú · Ingeniería de Sistemas e Informática</p>
+      </div>
+      <div class="footer-links">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#trayectoria">Trayectoria</a>
+        <a href="assets/docs/CV-Lorenzo-Arteaga.pdf" download>CV PDF</a>
+        <a href="#top">Volver arriba ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Lightbox Modal -->
+  <div class="case-modal" id="case-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="case-modal-backdrop" id="modal-backdrop"></div>
+    <div class="case-modal-dialog">
+      <div class="case-modal-header">
+        <div>
+          <h2 id="modal-title">Título del proyecto</h2>
+          <span class="mono modal-code" id="modal-code">01 · ERP / POS</span>
+        </div>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="Cerrar ficha técnica">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+
+      <div class="case-modal-body">
+        <div class="modal-gallery" id="modal-gallery">
+          <div class="modal-stage">
+            <img id="modal-main-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Vista ampliada del proyecto seleccionado" decoding="async">
+          </div>
+          <div class="modal-thumbs" id="modal-thumbs" role="group" aria-label="Capturas del proyecto"></div>
+        </div>
+
+        <div class="modal-info">
+          <p class="modal-summary" id="modal-summary"></p>
+
+          <div class="modal-block">
+            <span class="mono">ARQUITECTURA E IMPACTO</span>
+            <ul id="modal-highlights"></ul>
+          </div>
+
+          <div class="modal-block">
+            <span class="mono">TECNOLOGÍAS</span>
+            <ul class="tech-tags" id="modal-tags"></ul>
+          </div>
+
+          <div class="modal-actions" id="modal-actions"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Certificate Viewer Modal -->
+  <div class="case-modal" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title" hidden>
+    <div class="case-modal-backdrop" id="cert-modal-backdrop"></div>
+    <div class="case-modal-dialog cert-modal-dialog">
+      <div class="case-modal-header">
+        <div>
+          <h2 id="cert-modal-title">Certificación Oficial</h2>
+          <span class="mono modal-code" id="cert-modal-meta">Institución · Año</span>
+        </div>
+        <button type="button" class="icon-btn" id="cert-modal-close" aria-label="Cerrar diploma">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+
+      <div class="cert-modal-body">
+        <div class="cert-variants" id="cert-modal-variants" role="group" aria-label="Seleccionar diploma" hidden></div>
+
+        <div class="cert-stage">
+          <img id="cert-modal-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Vista previa del certificado oficial" decoding="async">
+        </div>
+
+        <p class="cert-modal-desc" id="cert-modal-desc"></p>
+
+        <div class="modal-actions" id="cert-modal-actions"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/modals.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

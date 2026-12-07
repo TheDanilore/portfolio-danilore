@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T20:30:00Z",
+  "title": "Design System: Lorenzo Arteaga · TheDanilore Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "cobalt-primary": {
+        "role": "primary",
+        "displayName": "Cobalt Primary",
+        "canonical": "oklch(55% 0.21 262)",
+        "tonalRamp": ["#111C44", "#172A66", "#1E3A8A", "#1E40AF", "#2563EB", "#4F83F1", "#8CB0F7", "#DBE7FE"]
+      },
+      "electric-azure": {
+        "role": "primary",
+        "displayName": "Electric Azure",
+        "canonical": "oklch(76% 0.14 232)",
+        "tonalRamp": ["#0B2538", "#103957", "#15517A", "#1D6FA3", "#38BDF8", "#6BD0FA", "#A7E3FC", "#E3F6FE"]
+      },
+      "daylight-cobalt": {
+        "role": "primary",
+        "displayName": "Daylight Cobalt",
+        "canonical": "oklch(49% 0.22 263)",
+        "tonalRamp": ["#0E1A42", "#132663", "#18368A", "#1D4ED8", "#3B6CE3", "#6B92EB", "#A3BDF3", "#E0EAFC"]
+      },
+      "live-emerald": {
+        "role": "secondary",
+        "displayName": "Live Emerald",
+        "canonical": "oklch(69% 0.17 162)",
+        "tonalRamp": ["#042F22", "#064E38", "#065F46", "#0A8762", "#10B981", "#3ED09F", "#87E3C4", "#D8F7EC"]
+      },
+      "obsidian-canvas": {
+        "role": "neutral",
+        "displayName": "Obsidian Canvas",
+        "canonical": "oklch(16% 0.02 258)",
+        "tonalRamp": ["#090D16", "#101726", "#1E293B", "#334155", "#52637A", "#7C8EA6", "#B3C0D1", "#E6ECF2"]
+      },
+      "obsidian-surface": {
+        "role": "neutral",
+        "displayName": "Obsidian Surface",
+        "canonical": "oklch(20% 0.025 258)",
+        "tonalRamp": ["#0B101B", "#101726", "#162033", "#24324B", "#3E506E", "#657896", "#9AA9C0", "#DCE3ED"]
+      },
+      "snow-ink": {
+        "role": "neutral",
+        "displayName": "Snow Ink",
+        "canonical": "oklch(98% 0.005 248)",
+        "tonalRamp": ["#1A222E", "#334155", "#516178", "#74859C", "#9AA8BC", "#CBD5E1", "#E5ECF3", "#F8FAFC"]
+      },
+      "slate-hairline": {
+        "role": "neutral",
+        "displayName": "Slate Hairline",
+        "canonical": "oklch(28% 0.025 256)",
+        "tonalRamp": ["#0E141F", "#162030", "#1E293B", "#334155", "#4D5E75", "#718299", "#A2B0C2", "#DCE2EA"]
+      },
+      "daylight-canvas": {
+        "role": "neutral",
+        "displayName": "Daylight Canvas",
+        "canonical": "oklch(100% 0 0)",
+        "tonalRamp": ["#1C2026", "#3A404A", "#5C6470", "#818996", "#A6AEBA", "#CBD1DB", "#EAECEF", "#FFFFFF"]
+      },
+      "midnight-ink": {
+        "role": "neutral",
+        "displayName": "Midnight Ink",
+        "canonical": "oklch(18% 0.025 258)",
+        "tonalRamp": ["#0B1220", "#162238", "#24344E", "#3A4C69", "#5C6E8A", "#8696AE", "#BAC5D4", "#E6EBF1"]
+      },
+      "daylight-hairline": {
+        "role": "neutral",
+        "displayName": "Daylight Hairline",
+        "canonical": "oklch(92% 0.01 252)",
+        "tonalRamp": ["#1C2430", "#334155", "#52627A", "#77869C", "#9EACC0", "#C4CEDB", "#E2E8F0", "#F5F7FA"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero greeting headline (#hero-title) only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Primary section titles and contact section headline."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Featured project, card, service, stack, timeline, and modal headers."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Lead copy, section intros, card summaries, and form labels capped at 70ch."
+      },
+      "label": {
+        "displayName": "Mono Label",
+        "purpose": "Numbered 01-12 indices, stack pills, URLs, live chips, and credential labels with tabular-nums."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow-card-dark",
+        "value": "0 14px 36px rgba(2, 6, 23, 0.42)",
+        "purpose": "Dark-mode ambient shadow for hero interactive stage, featured flagship card, and hovered project cards."
+      },
+      {
+        "name": "shadow-card-light",
+        "value": "0 12px 32px rgba(15, 23, 42, 0.07)",
+        "purpose": "Daylight-mode subtle ambient shadow for hero stage, featured project, and hovered cards."
+      },
+      {
+        "name": "shadow-modal-dark",
+        "value": "0 28px 64px rgba(2, 6, 23, 0.72)",
+        "purpose": "Deep elevation for the case study lightbox modal in dark mode."
+      },
+      {
+        "name": "shadow-modal-light",
+        "value": "0 28px 64px rgba(15, 23, 42, 0.22)",
+        "purpose": "Lightbox elevation over dimmed backdrop in Daylight mode."
+      },
+      {
+        "name": "active-underline",
+        "value": "inset 0 -2px 0 var(--accent)",
+        "purpose": "Zero-shift active underline for current nav link and active showcase tab."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Default deceleration curve for button lifts, tab highlights, and card hover borders."
+      },
+      {
+        "name": "interactive-duration",
+        "value": "180ms",
+        "purpose": "Crisp transition timing for buttons, nav links, theme toggles, filter pills, and cards."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "Honors prefers-reduced-motion: reduce by disabling smooth scroll and collapsing animations/transitions."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "480px"
+      },
+      {
+        "name": "md",
+        "value": "780px"
+      },
+      {
+        "name": "lg",
+        "value": "1080px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary Cobalt conversion button with inline arrow SVG and hover lift.",
+      "html": "<a href=\"#\" class=\"ds-btn ds-btn-primary\"><span>Cotizar por WhatsApp</span><svg class=\"ds-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14m-6-6 6 6-6 6\"/></svg></a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.78rem 1.25rem; border-radius: var(--radius-sm, 8px); font-family: var(--font-body, 'Onest', sans-serif); font-weight: 600; font-size: 0.9375rem; border: 1px solid transparent; text-decoration: none; cursor: pointer; transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1), border-color 180ms cubic-bezier(0.16, 1, 0.3, 1), transform 180ms cubic-bezier(0.16, 1, 0.3, 1); white-space: nowrap; } .ds-btn-primary { background: var(--accent-strong, #2563EB); color: var(--accent-ink, #FFFFFF); border-color: var(--accent-strong, #2563EB); } .ds-btn-primary:hover { background: #1E40AF; border-color: #1E40AF; transform: translateY(-1px); } .ds-btn-primary:focus-visible { outline: 2px solid var(--accent, #38BDF8); outline-offset: 2px; } .ds-icon { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.85; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Elevated neutral surface button for secondary exploration and modal triggers.",
+      "html": "<button type=\"button\" class=\"ds-btn ds-btn-secondary\">Ver 12 proyectos</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.78rem 1.25rem; border-radius: var(--radius-sm, 8px); font-family: var(--font-body, 'Onest', sans-serif); font-weight: 600; font-size: 0.9375rem; cursor: pointer; transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1), transform 180ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-secondary { background: var(--surface-2, #162033); color: var(--ink, #F8FAFC); border: 1px solid var(--border-strong, #334155); } .ds-btn-secondary:hover { background: var(--surface-hover, #1B273E); transform: translateY(-1px); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--accent, #38BDF8); outline-offset: 2px; }"
+    },
+    {
+      "name": "Theme Toggle Icon Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Square 38px header action button with inline sun SVG for Obsidian/Daylight switching.",
+      "html": "<button type=\"button\" class=\"ds-theme-toggle\" aria-label=\"Cambiar a modo claro\"><svg class=\"ds-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41\"/></svg></button>",
+      "css": ".ds-theme-toggle { width: 38px; height: 38px; border-radius: var(--radius-sm, 8px); border: 1px solid var(--border, #1E293B); background: var(--surface, #101726); color: var(--ink-secondary, #CBD5E1); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1), border-color 180ms cubic-bezier(0.16, 1, 0.3, 1), color 180ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-theme-toggle:hover { background: var(--surface-2, #162033); border-color: var(--border-strong, #334155); color: var(--ink, #F8FAFC); } .ds-theme-toggle:focus-visible { outline: 2px solid var(--accent, #38BDF8); outline-offset: 2px; } .ds-icon { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.85; stroke-linecap: round; stroke-linejoin: round; }"
+    },
+    {
+      "name": "Category Filter Pill Bar",
+      "kind": "chip",
+      "refersTo": "filter-chip",
+      "description": "Pill-shaped project category filter group with active Cobalt state.",
+      "html": "<div class=\"ds-filter-bar\" role=\"group\" aria-label=\"Filtrar proyectos\"><button type=\"button\" class=\"ds-filter-btn ds-is-active\">Todos (12)</button><button type=\"button\" class=\"ds-filter-btn\">ERP &amp; SaaS</button><button type=\"button\" class=\"ds-filter-btn\">Web &amp; E-Commerce</button></div>",
+      "css": ".ds-filter-bar { display: flex; flex-wrap: wrap; gap: 0.45rem; } .ds-filter-btn { padding: 0.5rem 0.9rem; border-radius: var(--radius-full, 999px); border: 1px solid var(--border-strong, #334155); background: var(--surface, #101726); color: var(--ink-secondary, #CBD5E1); font-family: var(--font-body, 'Onest', sans-serif); font-size: 0.84rem; font-weight: 600; cursor: pointer; transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1), color 180ms cubic-bezier(0.16, 1, 0.3, 1), border-color 180ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-filter-btn:hover { border-color: var(--accent, #38BDF8); color: var(--ink, #F8FAFC); } .ds-filter-btn.ds-is-active { background: var(--accent-strong, #2563EB); border-color: var(--accent-strong, #2563EB); color: #FFFFFF; } .ds-filter-btn:focus-visible { outline: 2px solid var(--accent, #38BDF8); outline-offset: 2px; }"
+    },
+    {
+      "name": "Sticky Header Navigation",
+      "kind": "nav",
+      "refersTo": "button-primary",
+      "description": "Single-row sticky header with LD brand mark, underline active state, theme toggle, and primary CTA.",
+      "html": "<header class=\"ds-header\"><div class=\"ds-header-inner\"><a href=\"#\" class=\"ds-brand\"><span class=\"ds-brand-mark\">LD</span><span>The<span class=\"ds-brand-accent\">Danilore</span></span></a><nav class=\"ds-nav\"><a href=\"#\" class=\"ds-nav-link ds-is-current\">Proyectos</a><a href=\"#\" class=\"ds-nav-link\">Servicios</a><a href=\"#\" class=\"ds-nav-link\">Stack</a></nav><a href=\"#\" class=\"ds-nav-cta\"><span>Cotizar</span><svg class=\"ds-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 17 17 7M7 7h10v10\"/></svg></a></div></header>",
+      "css": ".ds-header { background: var(--header-bg, rgba(9, 13, 22, 0.94)); border-bottom: 1px solid var(--border, #1E293B); padding: 0 1.25rem; } .ds-header-inner { height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; } .ds-brand { display: inline-flex; align-items: center; gap: 0.65rem; font-family: var(--font-display, 'Schibsted Grotesk', sans-serif); font-weight: 800; font-size: 1.125rem; letter-spacing: -0.02em; color: var(--ink, #F8FAFC); text-decoration: none; } .ds-brand-mark { width: 34px; height: 34px; border-radius: 9px; background: var(--accent-strong, #2563EB); color: #FFFFFF; display: grid; place-items: center; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.8125rem; font-weight: 600; } .ds-brand-accent { color: var(--accent, #38BDF8); } .ds-nav { display: flex; align-items: center; gap: 1.75rem; } .ds-nav-link { font-size: 0.9375rem; font-weight: 500; color: var(--ink-muted, #A8B7CC); text-decoration: none; padding: 0.25rem 0; transition: color 180ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-nav-link:hover, .ds-nav-link.ds-is-current { color: var(--ink, #F8FAFC); } .ds-nav-link.ds-is-current { box-shadow: inset 0 -2px 0 var(--accent, #38BDF8); } .ds-nav-link:focus-visible, .ds-brand:focus-visible, .ds-nav-cta:focus-visible { outline: 2px solid var(--accent, #38BDF8); outline-offset: 2px; } .ds-nav-cta { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.54rem 0.95rem; border-radius: var(--radius-sm, 8px); background: var(--accent-strong, #2563EB); color: #FFFFFF; font-size: 0.875rem; font-weight: 600; text-decoration: none; transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-nav-cta:hover { background: #1E40AF; } .ds-icon { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.85; stroke-linecap: round; stroke-linejoin: round; }"
+    },
+    {
+      "name": "Project Gallery Card (Circuit Plate)",
+      "kind": "card",
+      "refersTo": "project-card",
+      "description": "3-column catalog card featuring a dark-anchored architectural diagram plate, tech tags, and footer actions.",
+      "html": "<article class=\"ds-project-card\"><div class=\"ds-project-circuit\"><div class=\"ds-circuit-head\"><span>06 · MONOREPO DOCKER</span><span>JAVA ↔ FASTAPI ML</span></div><div class=\"ds-circuit-nodes\"><div class=\"ds-c-node\"><span>FRONTEND</span><strong>Vue.js 3</strong></div><span class=\"ds-c-arrow\">↔</span><div class=\"ds-c-node ds-c-core\"><span>CORE</span><strong>Spring Boot</strong></div><span class=\"ds-c-arrow\">↔</span><div class=\"ds-c-node\"><span>ML</span><strong>FastAPI</strong></div></div><div class=\"ds-circuit-store\"><span>PostgreSQL 15</span><span>·</span><span>Redis Alpine</span></div></div><div class=\"ds-project-body\"><h3>ChurnInsight — Predicción de Churn</h3><span class=\"ds-project-cat\">MICROSERVICIOS &amp; MACHINE LEARNING</span><p>Monorepo contenerizado que desacopla Java 21 / Spring Boot de inferencia predictiva en Python FastAPI.</p><ul class=\"ds-tech-tags\"><li>Java 21</li><li>Spring Boot</li><li>FastAPI ML</li><li>Docker</li></ul><div class=\"ds-project-foot\"><button type=\"button\" class=\"ds-detail-btn\">Ver arquitectura →</button><a href=\"#\" class=\"ds-ext-link\">GitHub ↗</a></div></div></article>",
+      "css": ".ds-project-card { max-width: 400px; background: var(--surface, #101726); border: 1px solid var(--border, #1E293B); border-radius: var(--radius-md, 12px); overflow: hidden; display: flex; flex-direction: column; color: var(--ink, #F8FAFC); transition: border-color 180ms cubic-bezier(0.16, 1, 0.3, 1), transform 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-project-card:hover { border-color: var(--border-strong, #334155); transform: translateY(-2px); box-shadow: var(--shadow-card, 0 14px 36px rgba(2, 6, 23, 0.42)); } .ds-project-circuit { aspect-ratio: 16 / 10; padding: 1rem; display: flex; flex-direction: column; justify-content: space-between; background: #0B1220; color: #F8FAFC; border-bottom: 1px solid var(--border, #1E293B); } .ds-circuit-head { display: flex; justify-content: space-between; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.75rem; color: #38BDF8; } .ds-circuit-nodes { display: flex; align-items: center; gap: 0.4rem; } .ds-c-node { flex: 1; background: #131E33; border: 1px solid #263754; border-radius: 8px; padding: 0.55rem 0.4rem; text-align: center; } .ds-c-node span { display: block; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.7rem; color: #CBD5E1; margin-bottom: 0.15rem; } .ds-c-node strong { font-size: 0.8rem; color: #F8FAFC; } .ds-c-core { border-color: #38BDF8; background: #122843; } .ds-c-arrow { color: #38BDF8; font-weight: 700; } .ds-circuit-store { display: flex; justify-content: center; gap: 0.5rem; font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.75rem; color: #CBD5E1; padding-top: 0.4rem; border-top: 1px solid #1E293B; } .ds-project-body { padding: 1.2rem; display: flex; flex-direction: column; gap: 0.65rem; } .ds-project-body h3 { margin: 0; font-family: var(--font-display, 'Schibsted Grotesk', sans-serif); font-size: 1.125rem; font-weight: 700; line-height: 1.25; } .ds-project-cat { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.75rem; font-weight: 600; color: var(--accent, #38BDF8); letter-spacing: 0.03em; } .ds-project-body p { margin: 0; font-size: 0.9rem; color: var(--ink-muted, #A8B7CC); line-height: 1.55; } .ds-tech-tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.38rem; } .ds-tech-tags li { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.75rem; padding: 0.24rem 0.58rem; border-radius: 6px; background: var(--surface-2, #162033); border: 1px solid var(--border, #1E293B); color: var(--ink-secondary, #CBD5E1); } .ds-project-foot { padding-top: 0.75rem; border-top: 1px solid var(--border, #1E293B); display: flex; align-items: center; justify-content: space-between; } .ds-detail-btn { background: transparent; border: none; padding: 0; font-size: 0.875rem; font-weight: 600; color: var(--ink, #F8FAFC); cursor: pointer; } .ds-detail-btn:hover { color: var(--accent, #38BDF8); } .ds-ext-link { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.78rem; font-weight: 600; color: var(--accent, #38BDF8); text-decoration: none; } .ds-ext-link:hover { text-decoration: underline; } .ds-detail-btn:focus-visible, .ds-ext-link:focus-visible { outline: 2px solid var(--accent, #38BDF8); outline-offset: 2px; }"
+    },
+    {
+      "name": "Interactive Live Product Showcase",
+      "kind": "custom",
+      "refersTo": "project-card",
+      "description": "Signature hero stage pairing a 4-tab switcher, browser status bar with live emerald chip, and caption footer.",
+      "html": "<div class=\"ds-stage\"><div class=\"ds-stage-tabs\" role=\"tablist\"><button type=\"button\" class=\"ds-stage-tab ds-is-active\"><span class=\"ds-mono\">01</span><span>DANILORE ONE</span></button><button type=\"button\" class=\"ds-stage-tab\"><span class=\"ds-mono\">02</span><span>BarberTrack</span></button></div><div class=\"ds-browser-bar\"><div class=\"ds-dots\"><span></span><span></span><span></span></div><span class=\"ds-browser-url\">inventory-store-app-six.vercel.app</span><span class=\"ds-live-chip\"><span class=\"ds-live-dot\"></span>En vivo</span></div><div class=\"ds-stage-screen\"><svg viewBox=\"0 0 320 120\" class=\"ds-schematic\" aria-hidden=\"true\"><rect x=\"12\" y=\"12\" width=\"92\" height=\"42\" rx=\"6\" fill=\"#162033\" stroke=\"#334155\"/><rect x=\"114\" y=\"12\" width=\"92\" height=\"42\" rx=\"6\" fill=\"#162033\" stroke=\"#38BDF8\"/><rect x=\"216\" y=\"12\" width=\"92\" height=\"42\" rx=\"6\" fill=\"#162033\" stroke=\"#334155\"/><rect x=\"12\" y=\"64\" width=\"296\" height=\"44\" rx=\"6\" fill=\"#101726\" stroke=\"#1E293B\"/></svg></div><div class=\"ds-stage-footer\"><div><h3>DANILORE ONE ERP</h3><p>Kardex multialmacén, alertas de lotes, POS y tesorería multi-tenant.</p></div><a href=\"#\" class=\"ds-stage-cta\">Abrir demo</a></div></div>",
+      "css": ".ds-stage { max-width: 560px; background: var(--surface, #101726); border: 1px solid var(--border-strong, #334155); border-radius: var(--radius-lg, 16px); overflow: hidden; box-shadow: var(--shadow-card, 0 14px 36px rgba(2, 6, 23, 0.42)); color: var(--ink, #F8FAFC); } .ds-stage-tabs { display: grid; grid-template-columns: repeat(2, 1fr); background: var(--surface-2, #162033); border-bottom: 1px solid var(--border, #1E293B); } .ds-stage-tab { background: transparent; border: none; border-right: 1px solid var(--border, #1E293B); padding: 0.8rem 0.75rem; display: flex; align-items: center; justify-content: center; gap: 0.45rem; font-size: 0.8125rem; font-weight: 600; color: var(--ink-muted, #A8B7CC); cursor: pointer; transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1), color 180ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-stage-tab:last-child { border-right: none; } .ds-stage-tab:hover { color: var(--ink, #F8FAFC); background: var(--surface-hover, #1B273E); } .ds-stage-tab.ds-is-active { background: var(--surface, #101726); color: var(--accent, #38BDF8); box-shadow: inset 0 -2px 0 var(--accent, #38BDF8); } .ds-stage-tab:focus-visible, .ds-stage-cta:focus-visible { outline: 2px solid var(--accent, #38BDF8); outline-offset: 2px; } .ds-mono { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.75rem; } .ds-browser-bar { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding: 0.55rem 1rem; border-bottom: 1px solid var(--border, #1E293B); } .ds-dots { display: flex; gap: 5px; } .ds-dots span { width: 9px; height: 9px; border-radius: 50%; background: var(--border-strong, #334155); } .ds-browser-url { font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.75rem; color: var(--ink-muted, #A8B7CC); } .ds-live-chip { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.22rem 0.6rem; border-radius: 999px; background: var(--live-soft, rgba(16, 185, 129, 0.14)); color: var(--live, #10B981); font-family: var(--font-mono, 'JetBrains Mono', monospace); font-size: 0.75rem; font-weight: 600; } .ds-live-dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; } .ds-stage-screen { background: var(--bg-alt, #0D1320); padding: 0.75rem 1rem; border-bottom: 1px solid var(--border, #1E293B); } .ds-schematic { width: 100%; height: auto; display: block; } .ds-stage-footer { padding: 1.1rem 1.25rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; } .ds-stage-footer h3 { margin: 0 0 0.25rem; font-family: var(--font-display, 'Schibsted Grotesk', sans-serif); font-size: 1.05rem; } .ds-stage-footer p { margin: 0; font-size: 0.85rem; color: var(--ink-muted, #A8B7CC); } .ds-stage-cta { padding: 0.54rem 0.95rem; border-radius: var(--radius-sm, 8px); background: var(--accent-strong, #2563EB); color: #FFFFFF; font-size: 0.875rem; font-weight: 600; text-decoration: none; white-space: nowrap; transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-stage-cta:hover { background: #1E40AF; }"
+    },
+    {
+      "name": "Contact Form Input",
+      "kind": "input",
+      "refersTo": "form-input",
+      "description": "Canvas-toned text field with strong hairline border and accent focus ring.",
+      "html": "<div class=\"ds-field\"><label for=\"ds-email\">Correo electrónico</label><input id=\"ds-email\" type=\"email\" class=\"ds-input\" placeholder=\"nombre@empresa.com\"></div>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 0.35rem; max-width: 360px; } .ds-field label { font-size: 0.84rem; font-weight: 600; color: var(--ink-secondary, #CBD5E1); } .ds-input { width: 100%; padding: 0.72rem 0.88rem; border-radius: var(--radius-sm, 8px); border: 1px solid var(--border-strong, #334155); background: var(--bg, #090D16); color: var(--ink, #F8FAFC); font-family: var(--font-body, 'Onest', sans-serif); font-size: 0.9375rem; caret-color: var(--accent, #38BDF8); transition: border-color 180ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-input::placeholder { color: var(--ink-muted, #A8B7CC); } .ds-input:hover { border-color: var(--accent, #38BDF8); } .ds-input:focus-visible { outline: 2px solid var(--accent, #38BDF8); outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Production Showcase",
+    "overview": "This design system powers a clean, dual-theme personal engineering studio built around verifiable shipped software rather than abstract claims or prose walls. It defaults to a deep Obsidian Dark workspace layered with subtle hairline borders and crisp cobalt/azure highlights, while offering a one-click Daylight White mode that preserves exact hierarchy and WCAG AA contrast.\n\nEvery section pairs direct personal authorship with structured technical evidence: an interactive live product stage leads the first viewport, followed by a numbered `01–12` project catalog, modular service and architecture matrices, and frictionless WhatsApp and email conversion panels. Confirmed visual rejections exclude any maritime or \"DESPACHO\" metaphor, the ivory/copper-orange (`#F4F3EE` / `#C84B24`) palette, kickers or eyebrows above headings, and dense text walls.",
+    "keyCharacteristics": [
+      "Dual-theme Obsidian Dark (`:root`) and Daylight White (`[data-theme=\"light\"]`) driven by CSS custom properties",
+      "Border-first surface hierarchy (`1px solid var(--border)`) alternating between primary and secondary band backgrounds",
+      "Interactive Live Product Showcase (`hero-stage`) with zero-shift tab switching and live status indicators",
+      "Three-font pairing uniting geometric display weight (`Schibsted Grotesk`), clean UI prose (`Onest`), and tabular technical metadata (`JetBrains Mono`)",
+      "Scannable modular grids with `01–12` numbered indexing and inline SVG iconography"
+    ],
+    "rules": [
+      {
+        "name": "The Dual-Surface Parity Rule",
+        "body": "Every surface, ink, border, and semantic token defined on `:root` has a direct `[data-theme=\"light\"]` counterpart so theme switching preserves contrast and structural boundaries without layout or style drift.",
+        "section": "colors"
+      },
+      {
+        "name": "The Semantic Live-Only Emerald Rule",
+        "body": "Emerald (`live-emerald` / `daylight-emerald`) is reserved exclusively for real-time availability indicators, `En vivo` production chips, and form success states; interactive CTAs always use Cobalt or Electric Azure.",
+        "section": "colors"
+      },
+      {
+        "name": "The Technical Plate Dark Anchor Rule",
+        "body": "Architectural diagram plates (`.project-circuit`), vertical code-video plates (`.project-media-portrait`), and screenshot overlay badges (`.project-index`, `.project-badge`) remain anchored on dark `#0B1220` / `rgba(9, 13, 22, 0.9)` grounds across both themes so technical diagrams and screenshot overlays stay legible.",
+        "section": "colors"
+      },
+      {
+        "name": "The Direct Heading Rule",
+        "body": "Headings lead sections and cards directly without decorative kickers or eyebrows above them; technical codes, dates, and category labels sit beneath the heading or inside media corner badges.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Mono Index Rule",
+        "body": "All project numbers (`01–12`), dates, URLs, and stack badges use `JetBrains Mono` with `font-variant-numeric: tabular-nums` so numbers and metadata align cleanly across tabs and cards.",
+        "section": "typography"
+      },
+      {
+        "name": "The Border-First Hierarchy Rule",
+        "body": "Structural separation relies on `1px` hairline borders and stepped `--bg` / `--surface` / `--surface-2` fills at rest; `--shadow-card` and `translateY(-2px)` lift are reserved for flagship containers and card hover states.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do preserve both `:root` (Obsidian Dark) and `[data-theme=\"light\"]` (Daylight White) CSS custom properties across every surface, ink, and border token.",
+      "Do keep `Schibsted Grotesk` for headings, `Onest` for UI/body copy (capped at `70ch`), and `JetBrains Mono` with `tabular-nums` for numbered `01–12` indices, dates, URLs, and stack specs.",
+      "Do use inline `<svg class=\"icon\">` glyphs for UI controls and keep `:focus-visible` (`2px solid var(--accent)`, `2px` offset) plus `@media (prefers-reduced-motion: reduce)` intact.",
+      "Do anchor structural depth with `1px` hairline borders (`--border` / `--border-strong`), reserving `--shadow-card` and `translateY(-2px)` for flagship stages and card hover states."
+    ],
+    "donts": [
+      "Don't add kickers or eyebrows above headings; lead directly with the heading and place technical codes or proof badges below or inside media corner plates.",
+      "Don't reintroduce maritime/\"DESPACHO\" metaphors, ivory/copper-orange (`#F4F3EE` / `#C84B24`) colors, or dense prose walls.",
+      "Don't use emerald (`--live`) on primary conversion buttons; keep emerald strictly for live status indicators and form success feedback.",
+      "Don't add unverified metrics, external icon font packages, or unstyled layout shifts when switching showcase tabs."
+    ]
+  }
+}
